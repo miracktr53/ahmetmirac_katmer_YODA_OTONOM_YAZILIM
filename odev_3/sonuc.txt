@@ -1,0 +1,9 @@
+=== SURUS VERISI ANALIZ RAPORU ===
+Toplam olcum sayisi: 61
+Eksik (bos) olcum sayisi: 2
+Gecerli olcum sayisi: 59
+Ortalama hiz: 15.72 km/h
+Maksimum hiz: 34.40 km/h (41. saniye)
+Durma suresi (hiz = 0): 15 saniye
+Hiz limitini (30 km/h) asan olcum sayisi: 9
+Yaklasik kat edilen mesafe (Bonus): 257.69 m
